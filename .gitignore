@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Models & weights
+*.pt
+*.onnx
+
+# Data & videos
+data/
+*.mp4
+*.avi
+*.mkv
+
+# OS / misc
+.env
+docker-data/
+

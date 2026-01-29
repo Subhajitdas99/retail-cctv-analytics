@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+numpy
+supervision
+fastapi
+uvicorn
+python-multipart
+onnxruntime
